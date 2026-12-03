@@ -8,15 +8,6 @@
 ### Skills
 [![My Skills](https://skillicons.dev/icons?i=java,python,go,nodejs,jquery&theme=light)](https://skillicons.dev)
 
-<!-- Copy-paste in your Readme.md file -->
-### Stats
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=39974230" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=39974230&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @SchrodingerFish" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=39974230&image_size=auto&color_scheme=light" width="771" height="auto">
-  </picture>
-</a>
-
 
 ### Contribution
 [![GitHub Streak](https://streak-stats.demolab.com?user=SchrodingerFish)](https://git.io/streak-stats)
